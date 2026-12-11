@@ -1,8 +1,13 @@
 # badge-checkin-scoreboard
 
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/bianwenfei/badge-checkin-scoreboard/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/bianwenfei/badge-checkin-scoreboard/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+
+
 > Print each user's lifetime check-in count directly on their badge and let badges level up only through check-ins, turning the badge itself into a public scoreboard people return daily to raise.
 
-A design sentence from a one-sentence contest, implemented as literally as possible. The sentence is the design; `main.ts` prints it.
+A design sentence from a one-sentence contest, implemented as literally as possible. The sentence is the design; `main.ts` writes it to /output/entry.txt and prints it.
 
 ## Run it
 
@@ -12,7 +17,7 @@ node main.ts
 
 Node 22 or newer, because the file is TypeScript and relies on Node's built-in type stripping, which is on by default in current 22.x releases (tested on v22.23.3). On an older 22.x, pass `--experimental-strip-types`. No `npm install`, no build step, no dependencies, and no arguments to pass.
 
-Running it prints the sentence above as a single line on stdout and exits 0. It writes no files and nothing reaches stderr, so `node main.ts | od -c` shows one line ending in a single `\n`.
+Running it prints the sentence above as a single line on stdout and exits 0. It writes /output/entry.txt and nothing reaches stderr, so `node main.ts | od -c` shows one line ending in a single `\n`.
 
 ## Why the badge becomes a scoreboard
 
